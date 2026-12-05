@@ -51,9 +51,8 @@ int main(){
         tat[i]= waitingtime[i]+brusttime[i];
         totaltat+=tat[i];
         totalwt+=waitingtime[i];
-        cout<<i+1<<"\t"<<brusttime[i]<<"\t"<<waitingtime[i]<<"\t"<<tat[i]<<endl;
+        cout<<i+1<<"\t"<<brusttime[i]<<"\t"<<waitingtime    [i]<<"\t"<<tat[i]<<endl;        
      }
-cout<<"Average waiting time: "<<totalwt/n<<endl;
-cout<<"Average turnaround time: "<<totaltat/n<<endl;
+
     return 0;
 }
